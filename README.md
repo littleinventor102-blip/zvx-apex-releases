@@ -46,8 +46,8 @@ Go to the **[Releases](../../releases/latest)** page to download:
 | `ZVX-Mac-AppleSilicon-arm64.zip` | macOS Apple Silicon (`arm64`) | 7,174,217 B | `5CCA18A19C51996D4C9D510268E11708FDAA355240B3EB2AAF4197E455D54CDA` |
 | `ZVX-Mac-Intel-x64.zip` | macOS Intel (`amd64`) | 7,757,129 B | `B49C87F1B1A576869A68F0871C98A2C1AF84B1E758D21F16C0B3CFF5C53A56D5` |
 
-### VirusTotal Scan Reports / 掃描報告
-- Pending upload verification (will be updated immediately after VirusTotal scan).
+### Integrity & VirusTotal Verification / 完整性與 VirusTotal 掃描驗證
+- No pre-submitted VirusTotal report is published yet for these binaries. Before running any downloaded binary, verify its local SHA-256 checksum against [`SHA256SUMS.txt`](./SHA256SUMS.txt) (or the table above), and optionally upload the file or download URL to [VirusTotal](https://www.virustotal.com/gui/home/upload) for independent scanning.
 
 ---
 
